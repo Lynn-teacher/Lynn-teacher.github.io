@@ -1,0 +1,70 @@
+.county-quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin: 1.1rem 0 .75rem;
+}
+
+.county-quick-links a {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: .4rem .2rem;
+  border: 1px solid #a9bdad;
+  border-radius: .55rem;
+  background: #edf4ee;
+  color: #29483a;
+  font-size: clamp(.82rem, 3.5vw, 1rem);
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.county-quick-links a:hover { background: #dcebdd; }
+.county-quick-links a:focus-visible,
+.county-disclosure summary:focus-visible { outline: 2px solid #4e6b80; outline-offset: 2px; }
+
+.county-date-summary {
+  margin: 0 0 .75rem;
+  padding: .75rem .9rem;
+  border: 1px solid #d3dfd5;
+  border-radius: .55rem;
+  background: #fffefa;
+  text-align: left;
+}
+
+.county-date-summary h2 { margin: 0; font-size: 1rem; }
+.county-date-summary dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .3rem .7rem; margin: .35rem 0 0; }
+.county-date-summary dt { font-size: .88rem; }
+.county-date-summary dd { margin: 0; font-size: .9rem; font-variant-numeric: tabular-nums; font-weight: 700; }
+.county-date-summary dd span { margin-inline-start: .4em; color: #4c5b52; font-weight: 400; }
+.county-overview-status { margin: .75rem 0; color: #4c5b52; text-align: left; }
+
+.county-disclosure {
+  margin: .75rem 0;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: #fffefa;
+  text-align: left;
+  scroll-margin-top: 1rem;
+}
+
+.county-disclosure > summary {
+  min-height: 44px;
+  padding: .65rem .75rem;
+  color: #29483a;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.county-disclosure-content { padding: 0 .75rem .75rem; overflow-wrap: anywhere; }
+.county-disclosure-content p { margin: 0 0 .55rem; }
+.county-disclosure-content p:last-child { margin-bottom: 0; }
+.county-disclosure-content a { color: #365447; text-decoration: underline; text-underline-offset: .2em; }
+.county-source-links a { display: inline-flex; align-items: center; min-height: 44px; margin-inline-end: .3em; }
+
+@media (max-width: 500px) {
+  .county-date-summary dl { grid-template-columns: 1fr; gap: 0; }
+  .county-date-summary dt:not(:first-child) { margin-top: .35rem; }
+}
