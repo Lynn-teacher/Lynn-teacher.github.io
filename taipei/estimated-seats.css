@@ -1,0 +1,98 @@
+.estimated-seats {
+  scroll-margin-top: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.phase-event a[href="#estimated-seats"] {
+  display: flex;
+  width: fit-content;
+  font-weight: 700;
+}
+
+.estimated-seats .estimated-seats-controls {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1rem;
+}
+
+.estimated-seats-controls select {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  font-size: 1rem;
+}
+
+.estimated-seats button {
+  justify-self: start;
+  min-height: 44px;
+  padding: .45rem .75rem;
+  border: 1px solid #a2b8a6;
+  border-radius: .45rem;
+  background: #f2f7f2;
+  color: #29483a;
+  font: inherit;
+  cursor: pointer;
+}
+
+.estimated-seats button:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.estimated-seats button:focus-visible,
+.estimated-seats select:focus-visible,
+.estimated-seats a:focus-visible {
+  outline: 2px solid #4e6b80;
+  outline-offset: 2px;
+}
+
+.estimated-seats-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.estimated-seats-table thead { background: #edf4ee; }
+.estimated-seats-table th,
+.estimated-seats-table td {
+  padding: .72rem .65rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.estimated-seats-table thead th:last-child { width: 7rem; }
+.estimated-seats-table tbody th { font-weight: 400; }
+.estimated-seats-table td { color: #29483a; font-weight: 700; }
+.estimated-seats-program,
+.estimated-seats-meta { display: block; }
+.estimated-seats-program { margin: .2rem 0; }
+.estimated-seats-meta { color: #4c5b52; font-size: .88rem; }
+.estimated-seats-note { margin-top: .4rem; }
+
+.estimated-seats-sources,
+.estimated-seats-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem .85rem;
+}
+
+.estimated-seats-sources a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #365447;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.estimated-seats-table .estimated-seats-sources { font-size: .88rem; }
+.estimated-seats-pages { margin-top: 1rem; }
+.estimated-seats [hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  .estimated-seats .estimated-seats-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .75rem; }
+  .estimated-seats-table thead th:last-child { width: 5rem; }
+  .estimated-seats-table th,
+  .estimated-seats-table td { padding-inline: .35rem; }
+}
