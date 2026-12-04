@@ -134,6 +134,7 @@
     });
   }
 
+  form.after(document.querySelector('#estimated-seats-rules'));
   render();
   search.hidden = false;
   document.querySelector('#estimated-seats-fallback').hidden = true;

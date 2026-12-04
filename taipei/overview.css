@@ -1,0 +1,78 @@
+.taipei-quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin-top: 1.1rem;
+}
+
+.taipei-quick-links a {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: .45rem .2rem;
+  border: 1px solid #a9bdad;
+  border-radius: .55rem;
+  background: #edf4ee;
+  color: #29483a;
+  font-size: clamp(.85rem, 3.6vw, 1rem);
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.taipei-quick-links a:hover { background: #dcebdd; }
+.taipei-quick-links a:focus-visible,
+.taipei-disclosure summary:focus-visible {
+  outline: 2px solid #4e6b80;
+  outline-offset: 2px;
+}
+
+.taipei-registration {
+  margin-top: .75rem;
+  padding: .75rem .9rem;
+  border: 1px solid #d3dfd5;
+  border-radius: .55rem;
+  background: #fffefa;
+  text-align: left;
+}
+
+.taipei-registration h2 { margin: 0; font-size: 1rem; }
+.taipei-registration h2 span { margin-inline-start: .35rem; color: #4c5b52; font-size: .82rem; font-weight: 400; }
+.taipei-registration dl { margin: .25rem 0 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .7rem; }
+.taipei-registration dt { font-size: .87rem; }
+.taipei-registration dd { margin: 0; font-size: .9rem; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+.taipei-disclosure {
+  margin: .85rem 0;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  text-align: left;
+  scroll-margin-top: 1rem;
+}
+
+.taipei-disclosure > summary {
+  min-height: 44px;
+  padding: .65rem .75rem;
+  color: #29483a;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.taipei-disclosure-content { padding: 0 .75rem .75rem; }
+.taipei-disclosure-content p { margin: 0 0 .5rem; }
+.taipei-disclosure-content ul { padding-inline-start: 1.35rem; }
+.taipei-disclosure-content a { color: #365447; text-underline-offset: .2em; }
+.taipei-disclosure + .checked-date { margin-top: .85rem; }
+
+.estimated-seats .estimated-seats-notice {
+  margin: .7rem 0 .45rem;
+  font-size: .85rem;
+}
+
+.estimated-seats #estimated-seats-status { margin-top: .65rem; }
+
+@media (max-width: 500px) {
+  .taipei-registration dl { grid-template-columns: 1fr; gap: 0; }
+  .taipei-registration dt:not(:first-child) { margin-top: .4rem; }
+}
